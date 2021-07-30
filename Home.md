@@ -1,0 +1,1 @@
+This fork is dedicated to Bluetooth Standard Weight Profile and scales that implement it.
