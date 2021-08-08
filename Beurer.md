@@ -1,22 +1,34 @@
-# Bluetooth standard
-each cell contains `service UUID` : `characteristic UUID` / `handle`
+# Bluetooth standard characteristics
 ```
-|               | service: charac / handle |
-| ------------- | :----------------------- |
-|               | 0xffff : 0x???? / 0x???? |
+| characteristic           | service : characteristic |
+| ------------------------ | :----------------------- |
+| MANUFACTURER_NAME_STRING |  0x180a : 0x2a29         | 
+| MODEL_NUMBER_STRING      |  0x180a : 0x2a24         |
+| CURRENT_TIME             |  0x1805 : 0x2a2b         |
+| BATTERY_LEVEL            |  0x180f : 0x2a19         |
+| USER_CONTROL_POINT       |  0x181c : 0x2a9f         |
+| USER_AGE                 |  0x181c : 0x2a80         |
+| USER_DATE_OF_BIRTH       |  0x181c : 0x2a85         |
+| USER_GENDER              |  0x181c : 0x2a8c         |
+| USER_HEIGHT              |  0x181c : 0x2a8e         |
+| CHANGE_INCREMENT         |  0x181c : 0x2a99         |
+|                          |  0x???? : 0x????         |
+|                          |  0x???? : 0x????         |
+|                          |  0x???? : 0x????         |
+|                          |  0x???? : 0x????         |
 ```
 # Beurer scales
-each cell contains `service UUID` : `characteristic UUID` / `handle`
+each cell contains `service UUID` : `characteristic UUID`
 ```
-|               | BF105                    | BF600                    | BF850                    | BF950                    |
-| ------------- | :----------------------- | :----------------------- | :----------------------- | :----------------------- |
-| SCALE_SETTING | 0xffff : 0x0000 / 0x???? | 0xfff0 : 0xfff1 / 0x???? |
-| USER_LIST     | 0xffff : 0x0001 / 0x???? | 0xfff0 : 0xfff2 / 0x???? |
-| INITIALS      | 0xffff : 0x0002 / 0x???? |                          |
-| TARGET_WEIGHT | 0xffff : 0x0003 / 0x???? |                          |
-|               | 0xffff : 0x???? / 0x???? | 0xfff0 : 0x???? / 0x???? |
-|               | 0xffff : 0x???? / 0x???? | 0xfff0 : 0x???? / 0x???? |
-|               | 0xffff : 0x???? / 0x???? | 0xfff0 : 0x???? / 0x???? |
-|               | 0xffff : 0x???? / 0x???? | 0xfff0 : 0x???? / 0x???? |
-|               | 0xffff : 0x???? / 0x???? | 0xfff0 : 0x???? / 0x???? |
+|               | BF105           | BF600           | BF850           | BF950           |
+| ------------- | :-------------- | :-------------- | :-------------- | :-------------- |
+| SCALE_SETTING | 0xffff : 0x0000 | 0xfff0 : 0xfff1 |
+| USER_LIST     | 0xffff : 0x0001 | 0xfff0 : 0xfff2 |
+| INITIALS      | 0xffff : 0x0002 |                 |
+| TARGET_WEIGHT | 0xffff : 0x0003 |                 |
+|               | 0xffff : 0x???? | 0xfff0 : 0x???? |
+|               | 0xffff : 0x???? | 0xfff0 : 0x???? |
+|               | 0xffff : 0x???? | 0xfff0 : 0x???? |
+|               | 0xffff : 0x???? | 0xfff0 : 0x???? |
+|               | 0xffff : 0x???? | 0xfff0 : 0x???? |
 ```
