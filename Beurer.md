@@ -1,21 +1,21 @@
-# Bluetooth standard characteristics
+# Bluetooth standard characteristics typically used by scales
 ```
-| characteristic           | service : characteristic |
-| ------------------------ | :----------------------- |
-| MANUFACTURER_NAME_STRING |  0x180a : 0x2a29         | 
-| MODEL_NUMBER_STRING      |  0x180a : 0x2a24         |
-| CURRENT_TIME             |  0x1805 : 0x2a2b         |
-| BATTERY_LEVEL            |  0x180f : 0x2a19         |
-| USER_CONTROL_POINT       |  0x181c : 0x2a9f         |
-| USER_AGE                 |  0x181c : 0x2a80         |
-| USER_DATE_OF_BIRTH       |  0x181c : 0x2a85         |
-| USER_GENDER              |  0x181c : 0x2a8c         |
-| USER_HEIGHT              |  0x181c : 0x2a8e         |
-| CHANGE_INCREMENT         |  0x181c : 0x2a99         |
-|                          |  0x???? : 0x????         |
-|                          |  0x???? : 0x????         |
-|                          |  0x???? : 0x????         |
-|                          |  0x???? : 0x????         |
+| characteristic name          | service : characteristic |
+| ---------------------------- | :----------------------- |
+| MANUFACTURER_NAME_STRING     |  0x180a : 0x2a29         | 
+| MODEL_NUMBER_STRING          |  0x180a : 0x2a24         |
+| CURRENT_TIME                 |  0x1805 : 0x2a2b         |
+| BATTERY_LEVEL                |  0x180f : 0x2a19         |
+|                              |                          |
+| USER_CONTROL_POINT           |  0x181c : 0x2a9f         |
+| USER_AGE                     |  0x181c : 0x2a80         |
+| USER_DATE_OF_BIRTH           |  0x181c : 0x2a85         |
+| USER_GENDER                  |  0x181c : 0x2a8c         |
+| USER_HEIGHT                  |  0x181c : 0x2a8e         |
+| CHANGE_INCREMENT             |  0x181c : 0x2a99         |
+|                              |                          |
+| BODY_COMPOSITION_MEASUREMENT |  0x181b : 0x2a9c         |
+| WEIGHT_MEASUREMENT           |  0x181d : 0x2a9d         |
 ```
 # Beurer scales
 each cell contains `service UUID` : `characteristic UUID`
